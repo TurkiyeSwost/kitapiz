@@ -53,25 +53,45 @@ Proje 20 fazda geliştirilmektedir. Her faz ayrı bir commit ile kaydedilir.
 
 Faz	Başlık	Durum
 01	Proje Planlama ve Gereksinim Analizi	✅ Tamamlandı
+
 02	Teknoloji Seçimi ve Mimari Tasarım	✅ Tamamlandı
+
 03	Proje Altyapısının Kurulması	⏳ Sırada
+
 04	UI/UX ve Tasarım Sistemi	⬜ Planlandı
+
 05	Ana Sayfa Geliştirme	⬜ Planlandı
+
 06	Kitap Veri Modeli ve Veritabanı	⬜ Planlandı
+
 07	Kitap Listeleme Sistemi	⬜ Planlandı
+
 08	Kitap Arama ve Filtreleme	⬜ Planlandı
+
 09	Kitap Detay Sayfası	⬜ Planlandı
+
 10	Kullanıcı Kayıt ve Giriş Sistemi	⬜ Planlandı
+
 11	Kullanıcı Profil Sistemi	⬜ Planlandı
+
 12	Favori Kitaplar Sistemi	⬜ Planlandı
+
 13	Kişiselleştirilmiş Kitap Tavsiyeleri	⬜ Planlandı
+
 14	Yapay Zekâ Destekli Öneri Sistemi	⬜ Planlandı
+
 15	Puanlama ve Yorum Sistemi	⬜ Planlandı
+
 16	Yönetim Paneli	⬜ Planlandı
+
 17	Güvenlik ve Veri Koruma	⬜ Planlandı
+
 18	Performans ve Responsive Optimizasyonu	⬜ Planlandı
+
 19	Test, Hata Ayıklama ve Son Kontroller	⬜ Planlandı
+
 20	Yayına Alma ve Proje Dokümantasyonu	⬜ Planlandı
+
 👤 Geliştirici
 
 [Miraç Gündüz] Bartın Üniversitesi – Yapay Zekâ Operatörlüğü Final Projesi
